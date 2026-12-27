@@ -1,0 +1,326 @@
+/* Typography */
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px 0;
+  color: #212529;
+  overflow-y: scroll;
+}
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+a {
+  color: #b92819;
+  font-weight: bold;
+}
+a:hover {
+  color: #005f8c;
+}
+.navbar {
+  border-top: 4px solid #b92819;
+}
+footer {
+  border-top: 5px solid #28a745;
+}
+footer hr {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+footer .copyright {
+  font-size: 0.95rem;
+}
+footer a:hover {
+  text-decoration: none;
+}
+.footer-title {
+  color: #28a745;
+}
+.footer-text,
+.footer-text a {
+  color: #d6d6d6;
+}
+.footer-text a:hover {
+  color: #28a745 !important;
+}
+
+/* Home */
+.jumbotron {
+  background:
+    linear-gradient(rgba(20, 120, 80, 0.18), rgba(20, 120, 80, 0.18)),
+    url("../dateien/StreckenBanner.png") left top #72937b;
+  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.6);
+}
+.jumbotron h1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 5rem;
+  letter-spacing: 3px;
+}
+.date-jumbo {
+  font:
+    900 2.5rem/1.2 "Saira Condensed",
+    sans-serif;
+  letter-spacing: 1px;
+  color: #e8fbcb;
+  -webkit-text-stroke: 1px rgba(0, 0, 0, 0.4);
+}
+@media (max-width: 575px) {
+  .jumbotron h1 {
+    font-size: clamp(2rem, 10vw, 5rem);
+    letter-spacing: 1px;
+  }
+  .date-jumbo {
+    font-size: 1.8rem;
+  }
+}
+/* Partners */
+.partner-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.6rem;
+  margin-top: 1.5rem;
+}
+
+.partner-item {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+
+  box-shadow:
+    0 3px 10px rgba(0, 0, 0, 0.08),
+    0 10px 24px rgba(0, 0, 0, 0.04);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.partner-item:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 6px 16px rgba(0, 0, 0, 0.11),
+    0 14px 30px rgba(0, 0, 0, 0.06);
+}
+
+/* Uniform image/ad area */
+
+.partner-image-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  aspect-ratio: 4 / 3;
+
+  padding: 1rem;
+  background: #f7f7f5;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.partner-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+/* Caption and button */
+
+.partner-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+
+  padding: 1rem 1.1rem 1.15rem;
+  text-align: center;
+}
+
+.partner-name {
+  margin: 0 0 1rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* Tablet */
+
+@media (max-width: 991.98px) {
+  .partner-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 575.98px) {
+  .partner-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .partner-image-wrap {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+/* Ausschreibung */
+.info-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.info-table td,
+.info-table th {
+  vertical-align: top;
+}
+.map {
+  display: block;
+  width: 80%;
+  height: 900px;
+  margin: auto;
+  border: 0;
+}
+@media (max-width: 767px) {
+  .map {
+    width: 100%;
+    height: 60vh;
+  }
+}
+section .info-table {
+  background: #f8f9fa;
+  border: 1px solid #d9dcdf;
+  box-shadow: 0 2px 4px #0001;
+  padding: 9px 5px;
+}
+section.compact .info-table tr:nth-child(odd) {
+  background: transparent;
+}
+section.plain .info-table {
+  padding: 0;
+  background: white;
+}
+section.plain .info-table tr:nth-child(odd) {
+  background: #f2f2f2;
+}
+section.plain .info-table td {
+  padding-right: 18px;
+}
+section .info-table th {
+  width: 33%;
+  border: 0;
+  font-size: 15px;
+  padding: 12px 10px 12px 14px;
+  color: #212529;
+}
+section .info-table td {
+  padding: 12px 14px 12px 6px;
+}
+section th i {
+  margin-right: 4px;
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+  section .info-table th {
+    width: 40%;
+    font-size: 13px;
+  }
+}
+.compact tr,
+.compact td,
+.compact th {
+  display: block;
+}
+.compact .info-table tr {
+  padding: 10px 15px;
+}
+section.compact .info-table th,
+section.compact .info-table td {
+  width: auto;
+  padding: 0;
+}
+section.compact .info-table th {
+  margin-bottom: 4px;
+}
+.place th {
+  display: none;
+}
+@media (max-width: 767px) {
+  section tr,
+  section td,
+  section th {
+    display: block;
+  }
+  section .info-table tr {
+    padding: 10px 12px;
+  }
+  section .info-table tbody tr th,
+  section .info-table tbody tr td {
+    width: auto !important;
+    padding: 2px !important;
+    border: 0;
+  }
+  section h4 {
+    font-size: 20px;
+  }
+}
+
+/* Anmeldung */
+.block {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2.5rem;
+}
+.block h4 {
+  font-weight: bold;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+}
+.block .card {
+  flex: 1;
+}
+.block .rowline {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 5px 0;
+}
+
+@media (max-width: 767px) {
+  .block h4 {
+    font-size: 20px;
+  }
+}
+
+/* Strecken */
+.route-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.profile {
+  width: 100%;
+}
+.walker {
+  vertical-align: -0.12em;
+  width: 1.28em;
+  height: 1.1em;
+}
+summary {
+  font-weight: bold;
+  color: #aa2925;
+  cursor: pointer;
+}
+details iframe {
+  width: 100%;
+  height: 490px;
+  border: 0;
+  margin-top: 12px;
+}
