@@ -76,40 +76,93 @@
     
 <!-- Navigation -->
 <div style="height:4px; background:#B92819;"></div>	
-<nav class="navbar navbar-expand-md navbar-dark bg-dark mb-3">
-    <div class="container">
-        <a href="https://laufgruppe-tsgkl.de/" class="navbar-brand mr-3" target="_blank"><img src="dateien/logoTSG.jpeg" class="img-fluid"/ style="width:40px"></a>
-        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarCollapse">
-            <div class="navbar-nav">
-                <a href="index.html" class="nav-item nav-link">Home</a>
-                <a href="ausschreibung.html" class="nav-item nav-link">Ausschreibung</a>
-                <a href="strecke.html" class="nav-item nav-link">Strecken</a>
-                <!--<a href="anfahrt.html" class="nav-item nav-link">Anfahrt</a>-->
-                <a href="anmeldung.html" class="nav-item nav-link">Anmeldung</a> 
-                <a href="ergebnisse.html" class="nav-item nav-link">Ergebnisse</a>
-               <!-- <a href="bilder.html" class="nav-item nav-link active">Bilder</a>-->
-				<div class="nav-item dropdown">
-   					 <a href="#" class="nav-link dropdown-toggle active"
-       					id="bilderDropdown" role="button"
-       					data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-       					 Bilder
-    				 </a>
-					<div class="dropdown-menu" aria-labelledby="bilderDropdown">
-       				 	<a class="dropdown-item" href="bilder.html">2026</a>
-        				<a class="dropdown-item" href="bilderalt.html">2022-25</a>
-   				 	</div>
-				</div>
-                <a href="english.html" class="nav-item nav-link"><img src="dateien/English.png" height="15px"></a>
-            </div>
-            <div class="navbar-nav ml-auto">
-                <a href="https://my.raceresult.com/426485/registration" target="_blank" rel="noopener noreferrer" class="btn btn-danger btn-sm font-weight-bold" style="color:#f1f3f5 !important;"><i class="fa-solid fa-user-pen mr-2"></i>
-                    Hier anmelden</a>
-            </div>
+<nav aria-label="Hauptnavigation" class="navbar navbar-expand-xl navbar-dark bg-dark mb-3">
+  <div class="container" style="max-width: 1320px; font-family: Arial, sans-serif;">
+    <a
+      class="navbar-brand mr-3"
+      href="https://laufgruppe-tsgkl.de/"
+      rel="noopener noreferrer"
+      target="_blank"
+    >
+      <img alt="TSG Kaiserslautern" class="img-fluid" src="dateien/logoTSG.jpeg" width="40" />
+    </a>
+    <button
+      aria-controls="navbarCollapse"
+      aria-expanded="false"
+      aria-label="Menü öffnen oder schließen"
+      class="navbar-toggler"
+      data-target="#navbarCollapse"
+      data-toggle="collapse"
+      type="button"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarCollapse">
+      <div class="navbar-nav">
+        <a class="nav-item nav-link" href="index.html">
+          <i aria-hidden="true" class="fa-solid fa-house mr-1"></i>
+          Home
+        </a>
+        <a class="nav-item nav-link" href="ausschreibung.html">
+          <i aria-hidden="true" class="fa-solid fa-file-lines mr-1"></i>
+          Ausschreibung
+        </a>
+        <a class="nav-item nav-link" href="strecke.html">
+          <i aria-hidden="true" class="fa-solid fa-route mr-1"></i>
+          Strecken
+        </a>
+        <a class="nav-item nav-link" href="anmeldung.html">
+          <i aria-hidden="true" class="fa-solid fa-user-pen mr-1"></i>
+          Anmeldung
+        </a>
+        <a class="nav-item nav-link" href="ergebnisse.html">
+          <i aria-hidden="true" class="fa-solid fa-trophy mr-1"></i>
+          Ergebnisse
+        </a>
+        <div class="nav-item dropdown">
+          <a
+            aria-expanded="false"
+            aria-haspopup="true"
+            class="nav-link dropdown-toggle active"
+            data-toggle="dropdown"
+            href="#"
+            id="bilderDropdown"
+            role="button"
+          >
+            <i aria-hidden="true" class="fa-solid fa-images mr-1"></i>
+            Bilder
+          </a>
+          <div aria-labelledby="bilderDropdown" class="dropdown-menu">
+            <a class="dropdown-item active" aria-current="page" href="bilder.html">2026</a>
+            <a class="dropdown-item" href="bilderalt.html">2022-25</a>
+          </div>
         </div>
-    </div>    
+        <a class="nav-item nav-link" href="english.html">
+          <img alt="English" height="15" src="dateien/English.png" />
+        </a>
+        <a
+          aria-label="Instagram"
+          class="nav-item nav-link d-flex align-items-center text-decoration-none"
+          href="https://www.instagram.com/tsg_kl_laufen/"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <i aria-hidden="true" class="fa-brands fa-instagram fa-lg"></i>
+        </a>
+      </div>
+      <div class="navbar-nav ml-auto">
+        <a
+          class="btn btn-danger btn-sm font-weight-bold text-light font-weight-bold"
+          href="https://my.raceresult.com/426485/registration"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <i aria-hidden="true" class="fa-solid fa-user-pen mr-2"></i>
+          Hier anmelden
+        </a>
+      </div>
+    </div>
+  </div>
 </nav>
 <!-- Navigation -->    
     
