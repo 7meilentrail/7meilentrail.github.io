@@ -502,3 +502,10 @@ JUMBOTRON
 
 
 
+
+/* Wider containers on large screens */
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1320px;
+    }
+}
