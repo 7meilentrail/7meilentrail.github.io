@@ -43,35 +43,42 @@ footer a:hover {
   color: #28a745 !important;
 }
 
-/* Home */
-.jumbotron {
-  background:
-    linear-gradient(rgba(20, 120, 80, 0.18), rgba(20, 120, 80, 0.18)),
-    url("../dateien/StreckenBanner.png") left top #72937b;
-  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.6);
+/* Home – keep the filter separate from the map, text and runners. */
+.greenjumbotron {
+  position: relative;
+  overflow: hidden;
+  z-index: 0;
+  color: white;
+  background-image: url("../dateien/StreckenBanner.png");
 }
+
+.greenjumbotron::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(rgba(20, 120, 80, 0.18), rgba(20, 120, 80, 0.18));
+  filter: saturate(1.8) contrast(1.12) brightness(1.03) hue-rotate(-4deg);
+}
+
 .jumbotron h1 {
   font-family: "Bebas Neue", sans-serif;
   font-size: 5rem;
   letter-spacing: 3px;
+  color: white;
+  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.6);
 }
+
 .date-jumbo {
-  font:
-    900 2.5rem/1.2 "Saira Condensed",
-    sans-serif;
+  font-family: "Saira Condensed", sans-serif;
+  font-weight: 800;
+  font-size: 2.5rem;
   letter-spacing: 1px;
-  color: #e8fbcb;
+  color: #e8fbcb !important;
   -webkit-text-stroke: 1px rgba(0, 0, 0, 0.4);
+  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.6);
 }
-@media (max-width: 575px) {
-  .jumbotron h1 {
-    font-size: clamp(2rem, 10vw, 5rem);
-    letter-spacing: 1px;
-  }
-  .date-jumbo {
-    font-size: 1.8rem;
-  }
-}
+
 /* Partners */
 .partner-grid {
   display: grid;
