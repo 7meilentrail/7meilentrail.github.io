@@ -331,3 +331,171 @@ details iframe {
   border: 0;
   margin-top: 12px;
 }
+
+/* Ergebnisse */
+.results {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 80px 30px;
+  padding-top: 20px;
+  padding-bottom: 24px;
+}
+.results section {
+  min-width: 0;
+}
+.results .archive,
+.results .gallery {
+  grid-column: 1/-1;
+}
+.results h4 {
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 16px;
+  margin-bottom: 22px;
+}
+.results-archive {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  align-items: center;
+  padding: 22px;
+  border: 1px solid #d9dcdf;
+  border-radius: 4px;
+  background: #f8f9fa;
+  box-shadow: 0 2px 4px #0001;
+}
+.results-archive b {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 1.25rem;
+}
+.results-archive > div + div {
+  border-left: 1px solid #ccc;
+  padding: 6px 0 6px 26px;
+}
+.results-years {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 12px;
+}
+.results-years .btn {
+  padding: 6px 20px;
+  background: white;
+}
+.results-years .btn-outline-success {
+  border-color: #218838;
+  color: #217540;
+}
+.results-years .btn-outline-dark {
+  color: #343a40;
+}
+.results-years .btn:hover,
+.results-years .btn:focus {
+  color: white;
+  background: #218838;
+}
+.results-years .btn-outline-dark:hover,
+.results-years .btn-outline-dark:focus {
+  background: #343a40;
+}
+.results tr {
+  display: table-row;
+}
+.results td {
+  display: table-cell;
+}
+/* Streckenrekorde und Hall of Fame */
+.results .record-header td {
+  background-color: #222;
+  color: #28a745;
+  font-weight: bold;
+  font-size: 1.05rem;
+  letter-spacing: 0.05em;
+  border-top: 2px solid #28a745;
+  border-bottom: 1px solid #28a745;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.results .record-table td,
+.results .record-table th {
+  vertical-align: middle;
+}
+
+.results .record-table {
+  border-top: 5px solid #28a745;
+}
+
+.results .record-tabs {
+  border-bottom: 5px solid #28a745;
+}
+
+.results .record-tabs .nav-link {
+  background-color: white;
+  color: #28a745 !important;
+  border: 1px solid #28a745;
+  margin-right: 6px;
+  font-weight: bold;
+  border-radius: 6px 6px 0 0;
+  transition: all 0.2s;
+}
+
+.results .record-tabs .nav-link:hover {
+  background-color: #f8f9fa;
+  color: #218838 !important;
+  border-color: #218838;
+}
+
+.results .record-tabs .nav-link.active {
+  background-color: #28a745;
+  color: white !important;
+  border-color: #28a745;
+  margin-bottom: -4px;
+}
+
+@media (max-width: 575px) {
+  .results .record-tabs .nav-link {
+    padding: 8px 6px;
+    font-size: 14px;
+  }
+}
+.record-photos {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 12px;
+  text-align: center;
+}
+.record-photos img {
+  max-width: 100%;
+  height: 156px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+.record-photos figcaption {
+  font-size: 14px;
+}
+.record-photos small {
+  color: #666;
+}
+@media (max-width: 991.98px) {
+  .results {
+    grid-template-columns: 100%;
+    row-gap: 56px;
+  }
+  .results-archive {
+    grid-template-columns: 100%;
+    gap: 12px;
+  }
+  .results-archive > div + div {
+    border: 0;
+    padding: 0;
+  }
+  .record-photos {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 575.98px) {
+  .record-photos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
