@@ -14,10 +14,15 @@
   font-size: 18px;
 }
 
-#years button:hover,
-#years button[aria-expanded="true"] {
+#years button:hover {
   border-color: #218838;
   box-shadow: 0 0 0 1px #218838;
+}
+
+#years button[aria-expanded="true"],
+#choices button[aria-expanded="true"] {
+  border-color: #218838;
+  box-shadow: 0 0 0 3px #218838;
 }
 
 #years img {
