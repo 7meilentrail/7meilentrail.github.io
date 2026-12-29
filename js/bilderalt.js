@@ -24,8 +24,11 @@ years.addEventListener('click', event => {
   if (!toggleCard(years, card, 'Galerien')) return;
 
   const year = document.getElementById(card.dataset.template);
-  choices.append(year.content.cloneNode(true));
-  choices.scrollIntoView();
+  const heading = document.createElement('h4');
+  heading.className = 'album-heading';
+  heading.textContent = 'GALERIEN ' + card.querySelector('strong').textContent;
+  choices.append(heading, year.content.cloneNode(true));
+  heading.scrollIntoView();
 });
 
 choices.addEventListener('click', event => {

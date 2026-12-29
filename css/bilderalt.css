@@ -22,7 +22,7 @@
 #years button[aria-expanded="true"],
 #choices button[aria-expanded="true"] {
   border-color: #218838;
-  box-shadow: 0 0 0 3px #218838;
+  box-shadow: 0 0 0 5px #218838;
 }
 
 #years img {
@@ -48,7 +48,23 @@
 }
 
 #choices:not(:empty) {
-  padding-top: 28px;
+  padding-top: 56px;
+  row-gap: 28px;
+}
+
+#choices .album-heading {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  scroll-margin-top: 32px;
+}
+
+.album-heading::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background: #ced4da;
 }
 
 @media (min-width: 761px) {
@@ -74,7 +90,7 @@
 
   #years {
     grid-template-columns: repeat(2, 1fr);
-    gap: 8px;
+    gap: 14px;
   }
 
   #years span {
