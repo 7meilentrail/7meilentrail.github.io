@@ -1,0 +1,105 @@
+#years {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+#years button {
+  padding: 0;
+  overflow: hidden;
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  color: #212529;
+  font-size: 18px;
+}
+
+#years button:hover,
+#years button[aria-expanded="true"] {
+  border-color: #218838;
+  box-shadow: 0 0 0 1px #218838;
+}
+
+#years img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+#years strong {
+  display: block;
+  font-size: 24px;
+  margin: 14px 0 2px;
+}
+
+#years small {
+  color: #50565a;
+  font-size: 15px;
+}
+
+#years span {
+  display: block;
+  margin: 15px;
+}
+
+#choices:not(:empty) {
+  padding-top: 28px;
+}
+
+@media (min-width: 761px) {
+  #choices button {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #choices small {
+    margin-bottom: 15px;
+  }
+
+  #choices .btn {
+    margin-top: auto;
+    align-self: stretch;
+  }
+}
+
+@media (max-width: 760px) {
+  #photos {
+    padding: 0 10px;
+  }
+
+  #years {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  #years span {
+    margin: 8px;
+    font-size: 14px;
+  }
+
+  #choices {
+    grid-template-columns: 1fr;
+  }
+
+  #choices img {
+    float: left;
+    width: 30%;
+    margin-right: 12px;
+  }
+
+  #choices strong {
+    font-size: 16px;
+    margin: 10px;
+  }
+
+  #choices small {
+    margin: 6px;
+    font-size: 14px;
+  }
+
+  #choices .btn {
+    display: inline-block;
+    margin: 6px 0;
+    font-size: 14px;
+  }
+}
