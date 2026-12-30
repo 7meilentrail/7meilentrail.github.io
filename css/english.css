@@ -1,0 +1,281 @@
+/* English page */
+.nav-accent {
+  height: 4px;
+  background: #b92819;
+}
+.greenjumbotron {
+  background-image: url("../dateien/StreckenBanner.png");
+}
+.greenjumbotron::before {
+  background-image: linear-gradient(rgba(20, 120, 80, 0.18), rgba(20, 120, 80, 0.18));
+}
+.greenjumbotron sup.ordinal {
+  font-size: 50%;
+  vertical-align: 0.4em;
+}
+.greenjumbotron img {
+  width: 200px;
+}
+footer .accent {
+  height: 5px;
+  background: #28a745;
+}
+footer a {
+  text-decoration: none;
+}
+footer .indent {
+  padding-left: 24px;
+}
+footer hr {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+footer .text-center.text-light {
+  font-size: 0.95rem;
+}
+#notices .card {
+  background-color: #f8f9fa;
+}
+
+#race {
+  font:
+    16px/1.55 Arial,
+    sans-serif;
+  max-width: 1320px;
+  margin: 48px auto;
+  padding: 0 24px;
+  color: #212529;
+}
+#race h4 {
+  font: 700 23px Arial;
+  margin: 0 0 22px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #ddd;
+  text-transform: uppercase;
+}
+#race h4 i {
+  margin-right: 10px;
+}
+#race section {
+  margin-bottom: 48px;
+}
+#race dl {
+  margin: 0;
+}
+#race dl > div {
+  display: grid;
+  grid-template-columns: 28% 1fr;
+  gap: 12px;
+  padding: 15px 18px;
+}
+#race dl > div:nth-child(odd) {
+  background: #f2f3f4;
+}
+#race dd {
+  margin: 0;
+}
+#race .card-body {
+  padding: 22px;
+}
+#race p:last-child {
+  margin-bottom: 0;
+}
+#race .pair {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+#race .pair:last-child {
+  margin-bottom: 0;
+}
+#race .btn {
+  font-weight: bold;
+  color: white;
+}
+#race .wide {
+  border-top: 4px solid #218838;
+}
+#race .wide .card-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 22px;
+}
+#race .wide b {
+  display: block;
+  font-size: 18px;
+}
+#race .wide span {
+  display: block;
+}
+@media (max-width: 991px) {
+  #race .wide .card-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 600px) {
+  #race {
+    padding: 0 15px;
+    margin-top: 30px;
+  }
+  #race dl > div,
+  #race .wide .card-body {
+    display: block;
+  }
+  #race dt {
+    margin-bottom: 6px;
+  }
+  #race .wide span {
+    margin-bottom: 14px;
+  }
+  #race h4 {
+    font-size: 20px;
+  }
+}
+
+#notices {
+  font:
+    16px/1.55 Arial,
+    sans-serif;
+  max-width: 1320px;
+  padding: 0 24px;
+  margin: auto;
+}
+#race dt i {
+  margin-right: 6px;
+}
+#race dt {
+  font-size: 15px;
+}
+@media (min-width: 601px) {
+  #race dl > div {
+    grid-template-columns: 31% 1fr;
+  }
+}
+@media (max-width: 600px) {
+  #notices {
+    padding: 0 15px;
+  }
+  #notices h4 {
+    font-size: 20px;
+  }
+}
+
+#race aside h4 {
+  display: flex;
+  align-items: center;
+  text-wrap: balance;
+}
+#race .bib {
+  display: inline-block;
+  flex: none;
+  position: relative;
+  border: 2px solid currentColor;
+  border-radius: 3px;
+  font: 900 14px/20px Arial;
+  letter-spacing: -0.5px;
+  padding: 2px 3px 0;
+  margin-right: 10px;
+}
+#race dt .bib {
+  font-size: 10px;
+  line-height: 14px;
+  padding: 2px 2px 0;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+.bib:before,
+.bib:after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.bib:before {
+  left: 2px;
+}
+.bib:after {
+  right: 2px;
+}
+#race aside .card-body i {
+  color: #343a40;
+}
+#race aside .card-body p {
+  padding-left: 29px;
+}
+#race aside .card-body p i {
+  margin-left: -29px;
+}
+#race aside .card-body p:first-child:not(:has(i)) {
+  padding-left: 0;
+}
+
+#notices .row .card-body {
+  display: flex;
+  flex-direction: column;
+}
+#notices .row .alert {
+  margin-top: auto;
+}
+
+#race aside .terms .card-body p {
+  padding: 0;
+}
+#race aside .terms h4 {
+  font-size: 19px;
+  line-height: 1.3;
+  border: 0;
+  padding: 0;
+}
+#race aside .terms .card-body {
+  background: #f8f9fa;
+  line-height: 1.48;
+  padding: 18px;
+}
+#race aside .terms .alert {
+  padding: 12px;
+}
+@media (min-width: 992px) {
+  #race .col-lg-8 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  #race .col-lg-8 dl > div {
+    padding-block: 19px;
+  }
+}
+
+.organisers-email {
+  overflow-wrap: anywhere;
+}
+.directions-wrap {
+  font:
+    16px/1.55 Arial,
+    sans-serif;
+  max-width: 1320px;
+  margin: 32px auto 48px;
+  padding: 0 24px;
+}
+.directions-wrap h4 {
+  font: 700 23px Arial;
+  margin: 0 0 22px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #ddd;
+  text-transform: uppercase;
+}
+.directions-wrap h4 i {
+  margin-right: 10px;
+}
+@media (max-width: 600px) {
+  .directions-wrap {
+    padding: 0 15px;
+  }
+  .directions-wrap h4 {
+    font-size: 20px;
+  }
+}
